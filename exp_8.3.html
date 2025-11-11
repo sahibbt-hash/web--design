@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Positioning Example</title>
+    <style>
+        .outer-box {
+            position: relative;           /* Parent box */
+            width: 300px;
+            height: 150px;
+            background-color: #ffe4b5;
+            border: 2px solid #cc8400;
+            margin: 30px auto;
+        }
+
+        .inner-box {
+            position: absolute;           /* Positioned relative to outer box */
+            top: 40px;
+            left: 100px;
+            width: 100px;
+            height: 60px;
+            background-color: #ff6600;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Positioning Properties Example</h2>
+
+    <div class="outer-box">
+        <div class="inner-box"></div>
+    </div>
+
+    <p>The orange box is <b>absolutely positioned</b> inside the yellow box.</p>
+
+</body>
+</html>
